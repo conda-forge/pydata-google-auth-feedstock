@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/p/pydata-google-auth/pydata-google-auth-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/p/pydata_google_auth/pydata_google_auth-${{ version }}.tar.gz
   sha256: c0719caa50afeb8b05ce2c3fd06d4c97c3e07993c380f81f4f349b55ff34482c
 
 build:
